@@ -37,7 +37,7 @@ RUN \
         readline-dev=8.3.3-r1 \
         sqlite-dev=3.53.4-r0 \
         tar=1.35-r5 \
-        tcl-dev=8.6.17-r1 \
+        tcl-dev=8.6.18-r0 \
         tk-dev=8.6.17-r1 \
         tk=8.6.17-r1 \
         util-linux-dev=2.42.3-r1 \
