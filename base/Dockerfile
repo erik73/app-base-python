@@ -33,7 +33,7 @@ RUN \
         musl-dev=1.2.6-r7 \
         ncurses-dev=6.6_p20261114-r0 \
         openssl-dev=3.5.10-r0 \
-        pax-utils=1.3.9-r1 \
+        pax-utils=1.3.11-r0 \
         readline-dev=8.3.3-r1 \
         sqlite-dev=3.53.4-r0 \
         tar=1.35-r5 \
