@@ -31,7 +31,7 @@ RUN \
         linux-headers=7.0.0-r1 \
         make=4.4.1-r4 \
         musl-dev=1.2.6-r7 \
-        ncurses-dev=6.6_p20260516-r0 \
+        ncurses-dev=6.6_p20261114-r0 \
         openssl-dev=3.5.9-r1 \
         pax-utils=1.3.9-r1 \
         readline-dev=8.3.3-r1 \
