@@ -38,7 +38,7 @@ RUN \
         sqlite-dev=3.53.4-r0 \
         tar=1.35-r5 \
         tcl-dev=8.6.18-r0 \
-        tk-dev=8.6.17-r1 \
+        tk-dev=8.6.18-r0 \
         tk=8.6.18-r0 \
         util-linux-dev=2.42.3-r1 \
         xz-dev=5.8.4-r0 \
