@@ -22,7 +22,7 @@ RUN \
         dpkg-dev=1.23.7-r0 \
         dpkg=1.23.7-r0 \
         expat-dev=2.11.0-r0 \
-        findutils=4.10.0-r1 \
+        findutils=4.11.0-r2 \
         gcc=15.2.0-r9 \
         gdbm-dev=1.26-r0 \
         libffi-dev=3.8.2-r1 \
