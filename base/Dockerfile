@@ -25,7 +25,7 @@ RUN \
         findutils=4.11.0-r2 \
         gcc=15.2.0-r9 \
         gdbm-dev=1.26-r0 \
-        libffi-dev=3.8.2-r1 \
+        libffi-dev=3.8.3-r0 \
         libnsl-dev=2.0.1-r2 \
         libtirpc-dev=1.3.5-r1 \
         linux-headers=7.2.1-r0 \
