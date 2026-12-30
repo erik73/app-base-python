@@ -30,7 +30,7 @@ RUN \
         libtirpc-dev=1.3.5-r1 \
         linux-headers=7.2.1-r0 \
         make=4.4.1-r4 \
-        musl-dev=1.2.6-r7 \
+        musl-dev=1.2.6-r9 \
         ncurses-dev=6.6_p20261114-r0 \
         openssl-dev=3.5.10-r0 \
         pax-utils=1.3.11-r0 \
